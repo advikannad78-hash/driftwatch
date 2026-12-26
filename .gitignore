@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local driftwatch runtime artifacts
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+demo_output/
+driftwatch_report.html
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

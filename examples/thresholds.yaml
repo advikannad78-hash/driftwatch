@@ -1,0 +1,22 @@
+# driftwatch threshold configuration (works with or without PyYAML)
+model_name: support-router-nlp
+prediction_col: prediction
+confidence_col: confidence
+text_cols: [ticket_text]
+ignore_cols: [ticket_id]
+webhook_min_severity: WARN
+
+thresholds:
+  text_cosine_warn: 0.10
+  text_cosine_critical: 0.25
+  text_oov_warn: 0.10
+  text_oov_critical: 0.25
+  text_length_js_warn: 0.08
+  text_length_js_critical: 0.20
+  confidence_drop_warn: 0.05
+  confidence_drop_critical: 0.12
+  class_tvd_warn: 0.10
+  class_tvd_critical: 0.25
+  missing_delta_warn: 0.03
+  missing_delta_critical: 0.10
+  n_bins: 8
