@@ -1,4 +1,4 @@
-"""Realistic reproducible dataset generator and multi-snapshot demo runner."""
+"""Synthetic, reproducible illustrative dataset generator and multi-snapshot demo runner."""
 
 from __future__ import annotations
 

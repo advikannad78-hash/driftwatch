@@ -200,6 +200,7 @@ def _cmd_demo(args: argparse.Namespace) -> int:
     tab = res["tabular_summary"]
     txt = res["text_summary"]
     print(f"driftwatch demo complete -> {res['output_dir']}")
+    print("  note: generated demo datasets are synthetic/illustrative sample data.")
     print(
         f"  tabular (loan-risk-xgb):     status={tab['overall_severity']} | "
         f"features={tab['total_features']} "
